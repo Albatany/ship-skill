@@ -103,9 +103,3 @@ The README includes install steps for 21 agents. Zips keep script permissions, h
 ## Contributing
 
 Fixing an agent row, adding a check or improving a message are all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License
-
-MIT. See [LICENSE](LICENSE).
-# ship-skill
-# ship-skill
