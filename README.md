@@ -2,7 +2,7 @@
 
 > Ship your agent skill to GitHub in one command: checked against the spec, flagged for the agents that will ignore parts of it, with the README, install steps and zip done for you.
 
-[![ci](https://github.com/Albatany/ship-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/Albatany/ship-skill/actions/workflows/ci.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen.svg)
+![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen.svg)
 
 You wrote a skill and it works in your agent. Now other people should be able to install it in *their* agent. That last step is boring and easy to get wrong: a name that breaks the spec, a tool name only one agent has, a README with no install steps, no license, a zip with junk inside.
 
